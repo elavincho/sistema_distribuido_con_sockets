@@ -108,4 +108,10 @@ servidor colapse, se rediseñó la arquitectura usando **sockets TCP**, un
 
 
 
+<div align="center">
+            <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="30" height="30" alt="ifts-29"/>
+            <p> IFTS N.º 29</p>
+            <p> Tecnicatura Superior en Desarrollo de Software · Programación sobre Redes · 2026</p>
+</div>
+
 
