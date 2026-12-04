@@ -106,7 +106,7 @@ servidor colapse, se rediseñó la arquitectura usando **sockets TCP**, un
 
 <img src="https://github.com/elavincho/PFO3_Redes/blob/master/img/diagrama_sistema_distribuido.jpg" width="" height="" alt="diagrama"/>
 
-
+---
 
 <div align="center">
             <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="30" height="30" alt="ifts-29"/>
