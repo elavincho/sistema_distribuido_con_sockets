@@ -1,4 +1,6 @@
-<img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="80" height="80" alt="ifts-29"/>
+<div align="center">
+       <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="80" height="80" alt="ifts-29"/>
+</div>
 
 # Programación sobre Redes
 
