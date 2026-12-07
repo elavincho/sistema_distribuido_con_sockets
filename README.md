@@ -1,5 +1,6 @@
 <div align="center">
        <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="80" height="80" alt="ifts-29"/>
+       <h1> IFTS N.º 29</h1>
 </div>
 
 # Programación sobre Redes
